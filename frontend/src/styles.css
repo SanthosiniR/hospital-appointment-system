@@ -1,0 +1,143 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f3f6fa;
+  color: #1f2a37;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 24px;
+  background: #1f3a5f;
+  color: white;
+}
+.brand { font-weight: 700; font-size: 18px; }
+.nav-links { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.nav-links a { color: white; text-decoration: none; }
+.nav-links a:hover { text-decoration: underline; }
+.user-tag { font-size: 14px; opacity: 0.85; }
+
+.container { max-width: 980px; margin: 24px auto; padding: 0 16px; }
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+.form-card { max-width: 440px; margin: 0 auto; }
+
+h2 { margin-top: 0; color: #1f3a5f; }
+h3 { margin: 0 0 6px; }
+
+label { display: block; margin: 12px 0 4px; font-size: 14px; font-weight: 600; }
+input, select {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #c5cdd8;
+  border-radius: 6px;
+  font-size: 15px;
+  background: white;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 9px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn:hover { background: #1d4ed8; }
+.btn:disabled { background: #a8b3c4; cursor: not-allowed; }
+.btn.small { margin-top: 0; padding: 5px 10px; font-size: 13px; }
+.btn.secondary { background: rgba(255, 255, 255, 0.2); }
+.btn.secondary:hover { background: rgba(255, 255, 255, 0.35); }
+.btn.danger { background: #dc2626; }
+.btn.danger:hover { background: #b91c1c; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-top: 18px; }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-bottom: 24px; }
+
+.muted { color: #6b7686; }
+.hint { font-size: 14px; color: #6b7686; }
+.error { background: #fee2e2; color: #991b1b; padding: 9px 12px; border-radius: 6px; }
+.success { background: #dcfce7; color: #166534; padding: 9px 12px; border-radius: 6px; }
+
+.slots { display: flex; flex-wrap: wrap; gap: 8px; }
+.slot {
+  padding: 8px 14px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  background: white;
+  color: #2563eb;
+  font-size: 15px;
+  cursor: pointer;
+}
+.slot.selected { background: #2563eb; color: white; }
+.slot:disabled { border-color: #c5cdd8; color: #a8b3c4; background: #eef1f5; cursor: not-allowed; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e5eaf0; font-size: 14px; }
+th { background: #eaf0f8; }
+
+.status { padding: 3px 9px; border-radius: 12px; font-size: 12px; font-weight: 700; }
+.status.booked { background: #dbeafe; color: #1e40af; }
+.status.cancelled { background: #fee2e2; color: #991b1b; }
+.status.completed { background: #dcfce7; color: #166534; }
+
+textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #c5cdd8;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+.tab {
+  padding: 7px 16px;
+  border: 1px solid #c5cdd8;
+  border-radius: 6px;
+  background: white;
+  color: #1f3a5f;
+  font-size: 14px;
+  cursor: pointer;
+}
+.tab.active { background: #1f3a5f; border-color: #1f3a5f; color: white; }
+
+.table-wrap { overflow-x: auto; }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 22px; }
+.stat {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.stat strong { font-size: 26px; color: #1f3a5f; }
+.stat span { font-size: 13px; color: #6b7686; }
+
+.status.past { background: #e5e7eb; color: #374151; }
